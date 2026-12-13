@@ -33,11 +33,12 @@ Always learning, building, and evolving as an engineer.
 ## Areas of Interest
 
 - Full-Stack Development
+- SDE
+- Data Engineering
 - API Development & Integration
 - Real-Time Application Development
 - Artificial Intelligence & Machine Learning
-- Generative AI & AI Agents
-- Cybersecurity
+
 
 <div align="center">
 
