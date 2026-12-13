@@ -15,15 +15,12 @@ Building practical applications, exploring emerging technologies, and continuous
 
 ## About Me
 
-I'm a Computer Science and Engineering student at Gopalan College of Engineering and Management, Bengaluru, driven by a passion for technology, innovation, and software development.
-
-I enjoy transforming ideas into practical solutions, exploring emerging technologies, and solving problems through creative thinking and logical reasoning.
-
-Currently focused on Full-Stack Development, Artificial Intelligence, and Software Engineering, while continuously strengthening my programming fundamentals and technical expertise.
-
-I believe in learning beyond the classroom, building through hands-on experience, and embracing challenges as opportunities to grow. I enjoy collaborating with like-minded individuals, experimenting with new ideas, and developing solutions that create meaningful impact.
-
-Always curious, constantly evolving, and committed to becoming a better engineer every day.
+I'm a Computer Science and Engineering student at Gopalan College of Engineering and Management, Bengaluru.  
+Passionate about Full-Stack Development, Artificial Intelligence, and Software Engineering.  
+I enjoy transforming ideas into practical solutions through code and creative thinking.  
+Constantly exploring emerging technologies and building hands-on projects.  
+Driven by curiosity, innovation, collaboration, and continuous learning.  
+Always learning, building, and evolving as an engineer.
 
 ## Technical Skills
 
@@ -36,9 +33,9 @@ Always curious, constantly evolving, and committed to becoming a better engineer
 ## Areas of Interest
 
 - Full-Stack Development
-- Artificial Intelligence & Machine Learning
 - API Development & Integration
 - Real-Time Application Development
+- Artificial Intelligence & Machine Learning
 - Generative AI & AI Agents
 - Cybersecurity
 
